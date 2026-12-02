@@ -21,13 +21,28 @@ I enjoy understanding how systems work, experimenting with technology and learni
 ### `~ ❯ projects`
 
 **[clipcut](https://github.com/Luiz-Wendland/clipcut)**  
-An open-source desktop video editor for Linux and Windows, developed with AI assistance.
+A local desktop video clip editor for Linux and Windows, developed with AI assistance.
 
 **[medusa-authentication-lab](https://github.com/Luiz-Wendland/bootcamp-santander-ciberseguranca/tree/main/medusa-authentication-lab)**  
 A controlled lab covering FTP and SMB authentication testing, log analysis and mitigation.
 
 **[dio-agent-security](https://github.com/Luiz-Wendland/bootcamp-santander-ciberseguranca/tree/main/dio-agent-security)**  
 Customizing an AI agent for vulnerability analysis and security education.
+
+**[python-malware-lab](https://github.com/Luiz-Wendland/bootcamp-santander-ciberseguranca/tree/main/python-malware-lab)**  
+Controlled Python security simulations for defensive learning.
+
+**[zelda3-rgds](https://github.com/Luiz-Wendland/zelda3-rgds)**  
+Released native dual-screen port for RG DS Plus / BananaOS.
+
+**[rgds64](https://github.com/Luiz-Wendland/rgds64)**  
+Experimental shared ARM64 GPU renderer for native N64 ports.
+
+**[oot-rgds-test](https://github.com/Luiz-Wendland/oot-rgds-test)** and **[shipwright-rgds](https://github.com/Luiz-Wendland/shipwright-rgds)**  
+Separate experimental Ocarina of Time porting and performance research projects.
+
+**[rgds-dual-screen-ports](https://github.com/Luiz-Wendland/rgds-dual-screen-ports)**  
+Evidence-based catalog of dual-screen Linux game ports.
 
 ### `~ ❯ environment`
 
