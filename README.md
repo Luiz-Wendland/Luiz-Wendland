@@ -42,8 +42,8 @@ Controlled Python security simulations for defensive learning.
 
 <div align="center">
 
-<a href="https://github.com/Luiz-Wendland#contribution-activity"><img width="49%" height="175" src="assets/account-activity-v3.svg" alt="GitHub activity: public account commits, stars and forks" /></a>
+<img width="49%" height="175" src="https://github-readme-stats-fast.vercel.app/api?username=Luiz-Wendland&custom_title=GitHub+activity&show_icons=true&hide_rank=true&include_all_commits=true&border_color=313244&title_color=89b4fa&icon_color=a6e3a1&text_color=cdd6f4&bg_color=181825" alt="GitHub activity" />
 
-<img width="41%" height="175" src="assets/curated-languages-v3.svg" alt="Repository languages for selected public projects" />
+<img width="41%" height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Luiz-Wendland&custom_title=Repository+languages&layout=compact&exclude_repo=rgds-dual-screen-ports,eReaderDS,oot-rgds-test,rgds64,dobra-rgds,zelda3-rgds,shipwright-rgds,Luiz-Wendland&border_color=313244&title_color=89b4fa&icon_color=a6e3a1&text_color=cdd6f4&bg_color=181825" alt="Repository languages excluding game projects" />
 
 </div>
