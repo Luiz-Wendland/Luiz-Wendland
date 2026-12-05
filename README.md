@@ -42,8 +42,8 @@ Controlled Python security simulations for defensive learning.
 
 <div align="center">
 
-<img width="49%" height="175" src="https://github-readme-stats.vercel.app/api?username=Luiz-Wendland&custom_title=GitHub+activity&show_icons=true&hide_rank=true&hide=stars&border_color=313244&title_color=89b4fa&icon_color=a6e3a1&text_color=cdd6f4&bg_color=181825" />
+<a href="https://github.com/Luiz-Wendland#contribution-activity"><img width="49%" height="175" src="assets/profile-activity.svg" alt="GitHub activity: view public contributions" /></a>
 
-<img width="41%" height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luiz-Wendland&custom_title=Repository+languages&layout=compact&border_color=313244&title_color=89b4fa&text_color=cdd6f4&bg_color=181825" />
+<img width="41%" height="175" src="assets/profile-project-tools.svg" alt="Project tools: Python, Qt Quick, Linux and Git" />
 
 </div>
