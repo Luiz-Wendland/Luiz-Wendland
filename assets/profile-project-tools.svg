@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="326" height="175" viewBox="0 0 326 175" role="img" aria-label="Project tools: Python · Qt Quick. Linux · Git">
-<rect x=".5" y=".5" width="325" height="174" rx="8" fill="#181825" stroke="#313244"/>
-<text x="22" y="37" fill="#89b4fa" font-family="system-ui,sans-serif" font-size="18" font-weight="650">Project tools</text>
-<path d="M22 54h282" stroke="#313244"/>
-<text x="22" y="91" fill="#a6e3a1" font-family="monospace" font-size="17">❯</text>
-<text x="49" y="91" fill="#cdd6f4" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Python · Qt Quick</text>
-<text x="49" y="119" fill="#a6adc8" font-family="system-ui,sans-serif" font-size="13">Linux · Git</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="175" viewBox="0 0 326 175" role="img" aria-label="Repository languages"><rect x=".5" y=".5" width="325" height="174" rx="8" fill="#181825" stroke="#313244"/><g font-family="system-ui,sans-serif"><text x="22" y="37" fill="#89b4fa" font-size="18" font-weight="650">Repository languages</text><path d="M22 52h282" stroke="#313244"/><text x="22" y="79" fill="#cdd6f4" font-size="14">Python</text><text x="304" y="79" text-anchor="end" fill="#a6e3a1" font-size="14" font-weight="600">47.0%</text><text x="22" y="104" fill="#cdd6f4" font-size="14">QML</text><text x="304" y="104" text-anchor="end" fill="#a6e3a1" font-size="14" font-weight="600">41.7%</text><text x="22" y="129" fill="#cdd6f4" font-size="14">TypeScript</text><text x="304" y="129" text-anchor="end" fill="#a6e3a1" font-size="14" font-weight="600">9.7%</text><text x="22" y="157" fill="#a6adc8" font-size="12">Selected public projects</text></g></svg>
