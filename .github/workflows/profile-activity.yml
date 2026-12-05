@@ -94,12 +94,12 @@ jobs:
           if not total:
               raise ValueError('No language data returned')
           language_rows = [(name, f'{count / total:.1%}') for name, count in languages.most_common(3)]
-          Path('assets/profile-activity.svg').write_text(card('GitHub activity', [('Commits', commits), ('Stars', stars), ('Forks', forks)], 390, 'Public account activity'), encoding='utf-8')
-          Path('assets/profile-project-tools.svg').write_text(card('Repository languages', language_rows, 326, 'Selected public projects'), encoding='utf-8')
+          Path('assets/account-activity-v3.svg').write_text(card('GitHub activity', [('Commits', commits), ('Stars', stars), ('Forks', forks)], 390, 'Public account activity'), encoding='utf-8')
+          Path('assets/curated-languages-v3.svg').write_text(card('Repository languages', language_rows, 326, 'Selected public projects'), encoding='utf-8')
           PY
       - name: Publish only changed cards
         run: |
-          git add assets/profile-activity.svg assets/profile-project-tools.svg
+          git add assets/account-activity-v3.svg assets/curated-languages-v3.svg
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'docs: refresh profile activity counters'
           for attempt in 1 2 3; do
